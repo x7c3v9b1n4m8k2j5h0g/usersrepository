@@ -23,6 +23,14 @@
         </svg>
       </button>
       <h1>TIU Virtual</h1>
+      <button class="fullscreen-button" id="fullscreen-button" type="button" aria-label="Activar pantalla completa" title="Pantalla completa" hidden>
+        <svg class="fullscreen-enter-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M8 3H3v5M3 3l6 6M16 3h5v5m0-5-6 6M3 16v5h5m-5 0 6-6m8 6h5v-5m0 5-6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <svg class="fullscreen-exit-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M9 3v6H3m0-6 6 6M15 3v6h6m0-6-6 6M3 15h6v6m-6 0 6-6m12 6h-6v-6m6 6-6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
     </header>
 
     <main class="credential" aria-label="Tarjeta de identificación universitaria">
@@ -64,7 +72,7 @@
         </p>
       </section>
     </main>
-
+    <p class="fullscreen-notice" id="fullscreen-notice" role="status" aria-live="polite" hidden></p>
   </div>
 </body>
 
