@@ -1,5 +1,6 @@
 const clock = document.querySelector("#clock-value");
 const date = document.querySelector("#clock-date");
+const statusTime = document.querySelector("#status-time");
 const timeZone = "America/Lima";
 const clockFormatter = new Intl.DateTimeFormat("es-PE", {
   timeZone,
@@ -39,6 +40,8 @@ function updateClock() {
 
   clock.textContent = timeText;
   clock.dateTime = timeText;
+  statusTime.textContent = timeText.slice(0, 5);
+  statusTime.dateTime = timeText.slice(0, 5);
 
   if (date.textContent !== dateText) {
     date.textContent = dateText;
