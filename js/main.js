@@ -118,3 +118,4 @@ fullscreenButton.addEventListener("click", async () => {
 document.addEventListener("fullscreenchange", updateFullscreenButton);
 fullscreenButton.hidden = false;
 updateFullscreenButton();
+
