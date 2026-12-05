@@ -39,6 +39,49 @@ body, h1, h2, dl, dd, p { margin: 0; }
   overflow: clip;
 }
 
+.status-bar,
+.gesture-bar {
+  display: none;
+}
+
+.status-bar {
+  align-items: center;
+  justify-content: space-between;
+  height: 6.3cqw;
+  padding-inline: 5.85cqw;
+  color: #606163;
+  font: 700 3.65cqw / 1 "Roboto", Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.status-icons {
+  display: flex;
+  align-items: center;
+  gap: 1.4cqw;
+}
+
+.status-network {
+  font-size: 1.9cqw;
+  font-weight: 500;
+}
+
+.status-signal { width: 3cqw; height: 3cqw; }
+.status-battery { width: 6cqw; height: 4cqw; }
+
+.gesture-bar {
+  align-items: center;
+  justify-content: center;
+  height: 3.8cqw;
+  background: #000;
+}
+
+.gesture-bar span {
+  width: 35cqw;
+  height: 0.9cqw;
+  border-radius: 1cqw;
+  background: #666;
+}
+
 .toolbar {
   display: flex;
   align-items: center;
@@ -101,7 +144,7 @@ body, h1, h2, dl, dd, p { margin: 0; }
   font-family: "Roboto", Arial, sans-serif;
   font-size: 9.3cqw;
   font-variant-numeric: tabular-nums;
-  letter-spacing: -0.8 em;
+  letter-spacing: -0.06em;
   line-height: 1;
 }
 
