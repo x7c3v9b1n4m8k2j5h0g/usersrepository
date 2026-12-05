@@ -97,19 +97,15 @@
 .phone:fullscreen {
   display: flex;
   flex-direction: column;
-  width: min(100vw, 30rem);
+  width: 100vw;
   height: 100svh;
-  min-height: 100svh;
+  height: 100dvh;
+  min-height: 0;
   margin: 0 auto;
   border-radius: 0;
   box-shadow: none;
-  overflow-x: hidden;
-  overflow-y: auto;
+  overflow: hidden;
   background: var(--sky);
-}
-
-.phone:fullscreen .credential {
-  flex: 1 0 auto;
 }
 
 .fullscreen-notice:not([hidden]) {
