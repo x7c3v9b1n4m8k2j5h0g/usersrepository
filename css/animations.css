@@ -1,0 +1,56 @@
+.cloudscape {
+  position: absolute;
+  top: 81.2cqw;
+  inset-inline: 0;
+  height: 26.05cqw;
+  overflow: clip;
+  pointer-events: none;
+}
+
+.cloud-track {
+  width: 200%;
+  height: 100%;
+  background: url("../assets/icons/clouds.svg") left center / 50% 100% repeat-x;
+  animation: cloud-drift 31s linear infinite;
+}
+
+/* Posiciones aproximadas a los 0, 4 y 8 segundos de la secuencia de referencia. */
+@keyframes cloud-drift {
+  from { transform: translateX(0); }
+  12.9% { transform: translateX(-4.3%); }
+  25.8% { transform: translateX(-11.9%); }
+  to { transform: translateX(-50%); }
+}
+
+.credential[data-motion="paused"] .cloud-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .credential:not([data-motion="playing"]) .cloud-track {
+    animation-play-state: paused;
+  }
+}
+
+.motion-button:not([hidden]) {
+  position: absolute;
+  z-index: 2;
+  top: 103cqw;
+  left: 50%;
+  transform: translateX(-50%);
+  min-height: 28px;
+  padding: 0.3em 0.7em;
+  border: 1px solid #b1aad6;
+  border-radius: 0.35em;
+  background: #f5f1ff;
+  color: #413555;
+  font: inherit;
+  font-size: max(12px, 2.2cqw);
+  opacity: 0;
+  cursor: pointer;
+}
+
+.motion-button:hover,
+.motion-button:focus-visible {
+  opacity: 1;
+}

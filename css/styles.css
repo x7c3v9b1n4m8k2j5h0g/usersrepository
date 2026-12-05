@@ -1,0 +1,181 @@
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("../assets/fonts/BebasNeue-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Public Sans";
+  src: url("../assets/fonts/PublicSans-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  font-family: "Public Sans", Arial, sans-serif;
+  background: #e3e6ee;
+  color: #475464;
+  --red: #da0a18;
+  --sky: #f6f7fb;
+  --display-font: "Bebas Neue", "Bahnschrift Condensed", "Arial Narrow", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, dl, dd, p { margin: 0; }
+
+.phone {
+  width: 100%;
+  margin-inline: auto;
+  container-type: inline-size;
+  background: var(--sky);
+  overflow: clip;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 5.85cqw;
+  height: 15.6cqw;
+  padding-inline: 5.85cqw;
+  border-bottom: max(1px, 0.28cqw) solid #d1d6da;
+}
+
+.toolbar h1 {
+  color: #050608;
+  font: 400 5.1cqw / 1 var(--display-font);
+  letter-spacing: 0.05cqw;
+  text-transform: uppercase;
+}
+
+.back-button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 7cqw;
+  height: 7cqw;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--red);
+  cursor: pointer;
+}
+
+.back-button svg { width: 5.25cqw; height: 5.25cqw; }
+
+.back-button:focus-visible,
+.motion-button:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+.credential {
+  position: relative;
+  isolation: isolate;
+  min-height: 197cqw;
+  background: linear-gradient(to bottom, var(--sky) 126cqw, #f1f3ff 126.3cqw);
+}
+
+.clock-block {
+  padding-top: 5.29cqw;
+  text-align: center;
+}
+
+.clock-value {
+  display: grid;
+  place-items: center;
+  width: 48.75cqw;
+  height: 16.57cqw;
+  margin-inline: auto;
+  padding-top: 0.72cqw;
+  border-radius: 2.1cqw;
+  background: #dadafe;
+  color: #040407;
+  font-size: 9.3cqw;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.clock-date {
+  display: block;
+  margin-top: 2.65cqw;
+  font-size: 4.18cqw;
+  line-height: 1.15;
+}
+
+.portrait {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 39.97%;
+  height: 53.2cqw;
+  margin: 7.85cqw auto 0;
+  background: #fff;
+  object-fit: cover;
+  clip-path: circle(26.55cqw at center);
+}
+
+.campus-art {
+  position: absolute;
+  z-index: -1;
+  top: 120.85cqw;
+  left: 0;
+  width: 100%;
+  height: 25.35cqw;
+}
+
+.student-card {
+  position: relative;
+  margin: 18.55cqw 5.15cqw 0;
+  min-height: 77.72cqw;
+  padding: 5.5cqw 2.4cqw 4.4cqw;
+  border-radius: 3.2cqw;
+  background: #fff;
+  text-align: center;
+}
+
+.student-card h2 {
+  color: var(--red);
+  font: 400 9.6cqw / 1.21 var(--display-font);
+  letter-spacing: 0.14cqw;
+  text-transform: uppercase;
+}
+
+.student-card h2 span {
+  display: block;
+  transform: scaleX(1.08);
+}
+
+.student-fields {
+  display: grid;
+  gap: 2.65cqw;
+  margin-top: 2.57cqw;
+  font-size: 3.65cqw;
+  line-height: 1.18;
+}
+
+.student-fields dd {
+  margin-top: 1.65cqw;
+  font-size: 4.15cqw;
+  font-weight: 700;
+}
+
+.degree {
+  margin-top: 5.05cqw;
+  font-size: 4.16cqw;
+  font-weight: 700;
+  line-height: 1.14;
+  text-transform: uppercase;
+}
+
+.student-campus {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.15cqw;
+  margin-top: 1.75cqw;
+  font-size: 4.19cqw;
+  line-height: 1.18;
+}
+
+.student-campus svg { width: 3.35cqw; height: 4.47cqw; }
+

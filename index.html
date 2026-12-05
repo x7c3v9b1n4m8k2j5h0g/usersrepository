@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es-PE">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>TIU Virtual</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</head>
+
+<body>
+  <div class="phone">
+    <header class="toolbar">
+      <button class="back-button" id="back-button" type="button" aria-label="Atrás">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="m15 4-8 8 8 8" stroke="currentColor" stroke-width="4" />
+        </svg>
+      </button>
+      <h1>TIU Virtual</h1>
+    </header>
+
+    <main class="credential" aria-label="Tarjeta de identificación universitaria">
+      <img class="campus-art" src="assets/images/campus.svg" alt="" width="718" height="182">
+
+      <div class="clock-block">
+        <time class="clock-value" id="clock-value">--:--:--</time>
+        <time class="clock-date" id="clock-date"></time>
+      </div>
+
+      <div class="cloudscape" aria-hidden="true">
+        <div class="cloud-track"></div>
+      </div>
+
+      <img class="portrait" src="assets/images/portrait-white.png" alt="Foto de perfil" width="1254" height="1254">
+      <button class="motion-button" id="motion-button" type="button" hidden>Pausar nubes</button>
+
+      <section class="student-card" aria-labelledby="student-name">
+        <h2 id="student-name"><span>Zamay Keythlin G***</span> <span>B***</span></h2>
+        <dl class="student-fields">
+          <div>
+            <dt>Código de alumno:</dt>
+            <dd>202615842</dd>
+          </div>
+          <div>
+            <dt>ID Banner:</dt>
+            <dd>N04041947</dd>
+          </div>
+        </dl>
+        <p class="degree">Ing. Sistemas de Información</p>
+        <p class="student-campus">
+          <svg viewBox="0 0 24 32" width="24" height="32" aria-hidden="true">
+            <path d="M12 13v16" stroke="#786761" stroke-width="2" />
+            <path d="M12 26v3" stroke="#4f433f" stroke-width="2" stroke-linecap="round" />
+            <circle cx="12" cy="10" r="6.4" fill="#e64a43" stroke="#b52928" stroke-width="1.5" />
+            <circle cx="10" cy="8" r="2" fill="#f68472" />
+          </svg>
+          Campus Monterrico
+        </p>
+      </section>
+    </main>
+
+  </div>
+</body>
+
+</html>
