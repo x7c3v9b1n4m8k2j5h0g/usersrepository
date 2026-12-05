@@ -64,3 +64,54 @@ document.querySelector("#back-button").addEventListener("click", () => {
 });
 
 updateClock();
+
+
+// Pantalla completa: conserva la composición de la tarjeta en escritorio y móvil.
+const phone = document.querySelector(".phone");
+const fullscreenButton = document.querySelector("#fullscreen-button");
+const fullscreenNotice = document.querySelector("#fullscreen-notice");
+let noticeTimer;
+
+function updateFullscreenButton() {
+  const isFullscreen = document.fullscreenElement === phone;
+  fullscreenButton.dataset.fullscreen = isFullscreen ? "active" : "inactive";
+  fullscreenButton.setAttribute(
+    "aria-label",
+    isFullscreen ? "Salir de pantalla completa" : "Activar pantalla completa",
+  );
+  fullscreenButton.title = isFullscreen ? "Salir de pantalla completa" : "Pantalla completa";
+}
+
+function showFullscreenNotice(message) {
+  fullscreenNotice.textContent = message;
+  fullscreenNotice.hidden = false;
+  clearTimeout(noticeTimer);
+  noticeTimer = setTimeout(() => {
+    fullscreenNotice.hidden = true;
+  }, 5000);
+}
+
+fullscreenButton.addEventListener("click", async () => {
+  if (typeof phone.requestFullscreen !== "function" || typeof document.exitFullscreen !== "function") {
+    showFullscreenNotice(
+      "Este navegador no permite activar pantalla completa desde la página. Prueba con un navegador actualizado que admita esta función.",
+    );
+    return;
+  }
+
+  try {
+    if (document.fullscreenElement) {
+      await document.exitFullscreen();
+    } else {
+      await phone.requestFullscreen();
+    }
+  } catch (error) {
+    showFullscreenNotice(
+      "No se pudo activar la pantalla completa. Revisa los permisos del navegador e inténtalo nuevamente.",
+    );
+  }
+});
+
+document.addEventListener("fullscreenchange", updateFullscreenButton);
+fullscreenButton.hidden = false;
+updateFullscreenButton();
