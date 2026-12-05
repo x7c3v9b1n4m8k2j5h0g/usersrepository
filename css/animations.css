@@ -71,7 +71,6 @@
   color: #413555;
   opacity: 0;
   cursor: pointer;
-  transition: opacity 150ms ease;
 }
 
 .fullscreen-button svg {
@@ -93,13 +92,6 @@
 .fullscreen-button:hover,
 .fullscreen-button:focus-visible {
   opacity: 1;
-}
-
-/* En pantallas táctiles no existe hover: deja el icono apenas visible. */
-@media (hover: none) and (pointer: coarse) {
-  .fullscreen-button {
-    opacity: 0.58;
-  }
 }
 
 .phone:fullscreen {
@@ -142,11 +134,5 @@
 @media (min-width: 47.5rem) {
   .phone:fullscreen {
     width: clamp(20rem, calc((100svh - 2rem) * 0.44875), 30rem);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .fullscreen-button {
-    transition: none;
   }
 }
