@@ -16,6 +16,20 @@
 
 <body>
   <div class="phone">
+    <div class="status-bar">
+      <time class="status-time" id="status-time">--:--</time>
+      <div class="status-icons" aria-hidden="true">
+        <span class="status-network">LTE</span>
+        <svg class="status-signal" viewBox="0 0 24 24">
+          <path d="M3 21v-4m5 4v-8m5 8V9m5 12V5m5 16V1" fill="none" stroke="currentColor" stroke-width="2.5" />
+        </svg>
+        <svg class="status-battery" viewBox="0 0 36 24">
+          <rect x="1" y="3" width="30" height="18" rx="8" fill="none" stroke="currentColor" stroke-width="2" />
+          <rect x="4" y="6" width="21" height="12" rx="5" fill="currentColor" />
+          <path d="M34 9v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </div>
+    </div>
     <header class="toolbar">
       <button class="back-button" id="back-button" type="button" aria-label="Atrás">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -72,6 +86,7 @@
         </p>
       </section>
     </main>
+    <div class="gesture-bar" aria-hidden="true"><span></span></div>
     <p class="fullscreen-notice" id="fullscreen-notice" role="status" aria-live="polite" hidden></p>
   </div>
 </body>
