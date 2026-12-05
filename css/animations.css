@@ -54,3 +54,99 @@
 .motion-button:focus-visible {
   opacity: 1;
 }
+
+
+/* Control discreto de pantalla completa en la barra superior. */
+.fullscreen-button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  margin-left: auto;
+  padding: 6px;
+  border: 1px solid #b1aad6;
+  border-radius: 0.4em;
+  background: #f5f1ff;
+  color: #413555;
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+
+.fullscreen-button svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.fullscreen-button[data-fullscreen="active"] .fullscreen-enter-icon,
+.fullscreen-button[data-fullscreen="inactive"] .fullscreen-exit-icon {
+  display: none;
+}
+
+.fullscreen-button[data-fullscreen="active"] .fullscreen-exit-icon,
+.fullscreen-button[data-fullscreen="inactive"] .fullscreen-enter-icon {
+  display: block;
+}
+
+.fullscreen-button:hover,
+.fullscreen-button:focus-visible {
+  opacity: 1;
+}
+
+/* En pantallas táctiles no existe hover: deja el icono apenas visible. */
+@media (hover: none) and (pointer: coarse) {
+  .fullscreen-button {
+    opacity: 0.58;
+  }
+}
+
+.phone:fullscreen {
+  display: flex;
+  flex-direction: column;
+  width: min(100vw, 30rem);
+  height: 100svh;
+  min-height: 100svh;
+  margin: 0 auto;
+  border-radius: 0;
+  box-shadow: none;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: var(--sky);
+}
+
+.phone:fullscreen .credential {
+  flex: 1 0 auto;
+}
+
+.fullscreen-notice:not([hidden]) {
+  position: fixed;
+  z-index: 5;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  width: fit-content;
+  max-width: min(34rem, calc(100vw - 2rem));
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+  border: 1px solid #b1aad6;
+  border-radius: 0.6rem;
+  background: #f5f1ff;
+  color: #413555;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  box-shadow: 0 0.3rem 1rem #1e293b26;
+}
+
+@media (min-width: 47.5rem) {
+  .phone:fullscreen {
+    width: clamp(20rem, calc((100svh - 2rem) * 0.44875), 30rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fullscreen-button {
+    transition: none;
+  }
+}
