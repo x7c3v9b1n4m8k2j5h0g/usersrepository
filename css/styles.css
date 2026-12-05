@@ -63,7 +63,8 @@ body, h1, h2, dl, dd, p { margin: 0; }
 .back-button svg { width: 5.25cqw; height: 5.25cqw; }
 
 .back-button:focus-visible,
-.motion-button:focus-visible {
+.motion-button:focus-visible,
+.fullscreen-button:focus-visible {
   outline: 2px solid var(--red);
   outline-offset: 2px;
 }
