@@ -11,6 +11,13 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Roboto";
+  src: url("../assets/fonts/Roboto-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   font-family: "Public Sans", Arial, sans-serif;
@@ -91,8 +98,10 @@ body, h1, h2, dl, dd, p { margin: 0; }
   border-radius: 2.1cqw;
   background: #dadafe;
   color: #040407;
+  font-family: "Roboto", Arial, sans-serif;
   font-size: 9.3cqw;
   font-variant-numeric: tabular-nums;
+  letter-spacing: -0.06em;
   line-height: 1;
 }
 
